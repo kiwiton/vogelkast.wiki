@@ -12,7 +12,7 @@ Deze vogelkast is gemaakt met
 
 [link naar onderdelen pagina](https://github.com/kiwiton/vogelkast/wiki/onderdelen)
 
-## opbouw
+## Aansluitingen
 
 de opbouw is vrij simpel gedaan en is makkelijk op te zetten
 
