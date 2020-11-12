@@ -6,11 +6,9 @@ Dit is mijn vogelkast.
 ## onderdelen
 
 Deze vogelkast is gemaakt met 
-> * raspberry pi4
-> * pir sensor
-> * camera module
-
-[link naar onderdelen pagina](https://github.com/kiwiton/vogelkast/wiki/onderdelen)
+> * [raspberry pi 4](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/?resellerType=home)
+> * [pir sensor](https://components101.com/hc-sr501-pir-sensor)
+> * [camera module](https://www.raspberrypi.org/products/camera-module-v2/?resellerType=home)
 
 ## Aansluitingen
 
