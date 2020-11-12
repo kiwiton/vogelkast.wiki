@@ -10,6 +10,8 @@ Deze vogelkast is gemaakt met
 > * pir sensor
 > * camera module
 
+[onderdelen pagina](https://github.com/kiwiton/vogelkast/wiki/onderdelen)
+
 ## opbouw
 
 de opbouw is vrij simpel gedaan en is makkelijk op te zetten
