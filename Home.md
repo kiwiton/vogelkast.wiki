@@ -22,6 +22,8 @@ de opbouw is vrij simpel gedaan en is makkelijk op te zetten
 
 ## Het programma
 
+[link voor info over programma](https://github.com/kiwiton/vogelkast/wiki/Camera-programma)
+
 mijn programma werkt als volgt...
 
 ## file sharing
