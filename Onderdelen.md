@@ -1,5 +1,3 @@
-# onderdelen
-
 ## pir sensor
 
 ## camera module
