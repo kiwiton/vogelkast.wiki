@@ -18,7 +18,7 @@ de opbouw is vrij simpel gedaan en is makkelijk op te zetten
 
 [pir en camera](https://github.com/kiwiton/vogelkast/wiki/Opbouw)
 
-# instalatie
+# installatie
 
 ## Het programma
 
@@ -27,8 +27,10 @@ de opbouw is vrij simpel gedaan en is makkelijk op te zetten
 mijn programma werkt als volgt...
 
 ## file sharing
+dit wordt gedaan via Owncloud
 
 ## wifi netwerk
+met een wifi signaal zou het dan mogelijk zijn om in een bod aan de filmpjes te kunnen
 
 
 
