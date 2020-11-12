@@ -22,7 +22,7 @@ de opbouw is vrij simpel gedaan en is makkelijk op te zetten
 
 [link voor info over programma](https://github.com/kiwiton/vogelkast/wiki/Camera-programma)
 
-mijn programma werkt als volgt...
+mijn programma heb ik gemaakt in python en werkt als volgt...
 
 ## file sharing
 dit wordt gedaan via Owncloud
